@@ -17,7 +17,7 @@ WORKDIR "/src/."
 RUN dotnet build "EnterpriseManagement.csproj" -c Release -o /app/build
 
 FROM build AS publish
-RUN dotnet publish "EnterpriseManagement.csproj" -c Release -o /app/publish
+RUN dotnet pubish "EnterpriseManagement.csproj" -c Release -o /app/publish
 
 FROM base AS final
 WORKDIR /app
